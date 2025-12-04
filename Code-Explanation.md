@@ -1,4 +1,4 @@
-#### D. Frame Processing Pipeline (Lines 280-320)
+#### Frame Processing Pipeline (Lines 280-320)
 ```kotlin
 private fun processFrame(imageProxy: ImageProxy) {
     try {
